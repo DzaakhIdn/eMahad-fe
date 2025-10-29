@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap");
+
+@import "tailwindcss/preflight";
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-linear-to-br from-emerald-50 via-white to-amber-50 text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "EB Garamond", serif;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    @apply bg-white/70 backdrop-blur-xl border border-emerald-100/50 shadow-lg;
+  }
+
+  .islamic-pattern {
+    background-image: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 10px,
+        rgba(16, 185, 129, 0.02) 10px,
+        rgba(16, 185, 129, 0.02) 20px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 10px,
+        rgba(217, 119, 6, 0.02) 10px,
+        rgba(217, 119, 6, 0.02) 20px
+      );
+  }
+}
